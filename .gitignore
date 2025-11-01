@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+/.venv/
+
+# User-generated content
+/server_uploads/
+/client_downloads/
+
+# IDE/Editor files (VS Code / PyCharm)
+.idea/
+.vscode/
+
+# Logs
+*.log

@@ -1,0 +1,8 @@
+# Core libraries for UI, audio, video, and screen capture
+
+PyQt5==5.15.10
+opencv-python==4.9.0.80
+pyaudio==0.2.14
+mss==9.0.1
+Pillow==10.3.0
+numpy==1.26.4
